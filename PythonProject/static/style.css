@@ -24,13 +24,13 @@ a:visited {
 }
 
 a:hover {
-  color: white;
+  color: yellow;
   background-color: transparent;
   text-decoration: underline;
 }
 
 a:active {
-  color: yellow;
+  color: pink;
   background-color: transparent;
   text-decoration: underline;
 }
