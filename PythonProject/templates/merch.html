@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="static/favicon.ico" sizes="any">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="device-width, initial-scale=1.0">
+
+    <title>Merch</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="comicTitle">
+        Check out our marketable plushies!!
+        <br>
+        <a href="/">Back</a>
+    </div>
+    <div class="merchBox1">
+        <figure style="position:relative; right:40px; top:-20px;">
+                <img src="/static/Merch/greesaplush.jpg"  width="auto" height="400px" alt="Greesa plushie">
+                <figcaption><br>Greesa Plush price: <br>£45</figcaption>
+            <button onclick="alert('Unavailable')">
+            Purchase now!
+        </button>
+        </figure>
+    </div>
+    <div class="merchBox1">
+        <figure style="position:relative; right:0px; top:-20px;">
+                <img src="/static/Merch/powellpowerpants.jpg" style="position:relative; right:4px; top:0px;" width="auto" height="400px" alt="Powell power pants">
+                <figcaption><br>Powell power pants: <br>£2984</figcaption>
+            <button onclick="alert('Unavailable')">
+            Purchase now!
+        </button>
+        </figure>
+    </div>
+    <div class="merchBox1">
+        <figure style="position:relative; right:0px; top:0px;">
+                <img src="/static/Merch/berry blast.png" style="position:relative; right:4px; top:0px;" width="auto" height="380px" alt="Powell power pants">
+                <figcaption><br>Powels Power: Berry Blast: £3.67</figcaption>
+            <button onclick="alert('Shipment rapidly approaching')">
+            Purchase now!
+        </button>
+        </figure>
+    </div>
+
+</body>
+</html>
