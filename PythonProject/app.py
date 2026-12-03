@@ -32,6 +32,10 @@ def locations():
 @app.route("/merch")
 def merch():
     return render_template("merch.html")
+
+@app.route("/grart")
+def grart():
+    return render_template("grart.html")
 # Run the application
 if __name__ == "__main__":
     app.run(debug=True)
