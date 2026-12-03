@@ -1,4 +1,4 @@
-web dev idk come se dice im tryna fuh
+web dev idk come se dice WE tryna fuh
 
                                                                                                                                                                                     
                                                                                                                                                                                     
